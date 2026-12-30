@@ -94,6 +94,13 @@ MongoDB · MySQL · H2 · Kafka · Maven · GitHub Actions
 [Public contributions on GitHub](https://github.com/search?q=author%3APrakhar007Pathak+is%3Apr&type=pullrequests)
 
 <!-- activity:start -->
+
+![GitHub contribution calendar](assets/activity.svg)
+
+126 contributions in the past year. Darker squares indicate less activity.
+
+Primary languages by repository (up to 100 recently updated public, non-fork projects) · JavaScript 5 · Java 2 · HTML 2 · EJS 1 · CSS 1
+
 <!-- activity:end -->
 
 ## `05 / CURRENTLY EXPLORING`
